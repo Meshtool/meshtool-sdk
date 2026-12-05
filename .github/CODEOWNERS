@@ -1,0 +1,4 @@
+# Every change needs a review from the owner, including changes to the release workflow.
+*                         @think-zone
+/.github/workflows/       @think-zone
+/package.json             @think-zone
