@@ -40,10 +40,10 @@
     "sdk",
     "typescript"
   ],
-  "homepage": "https://github.com/RightOnPar-LLC/meshtool-sdk#readme",
+  "homepage": "https://github.com/Meshtool/meshtool-sdk#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/RightOnPar-LLC/meshtool-sdk.git"
+    "url": "git+https://github.com/Meshtool/meshtool-sdk.git"
   },
   "license": "MIT",
   "publishConfig": {
@@ -70,7 +70,7 @@
     "typescript": "^5.7.3"
   },
   "bugs": {
-    "url": "https://github.com/RightOnPar-LLC/meshtool-sdk/issues",
+    "url": "https://github.com/Meshtool/meshtool-sdk/issues",
     "email": "support@meshtool.ai"
   },
   "author": "RightOnPar LLC <support@meshtool.ai> (https://market.meshtool.ai)"
